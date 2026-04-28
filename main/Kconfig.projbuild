@@ -1,0 +1,81 @@
+menu "Homelab Monitor Configuration"
+
+    menu "Wi-Fi Settings"
+        config MONITOR_WIFI_SSID
+            string "Wi-Fi SSID"
+            default "minha_rede"
+
+        config MONITOR_WIFI_PASSWORD
+            string "Wi-Fi Password"
+            default "minha_senha"
+
+        config MONITOR_WIFI_MAX_RETRY
+            int "Maximum retry attempts"
+            default 20
+    endmenu
+
+    menu "MQTT Settings"
+        config MONITOR_MQTT_BROKER_URI
+            string "MQTT Broker URI"
+            default "mqtt://192.168.20.10:1883"
+
+        config MONITOR_MQTT_USERNAME
+            string "MQTT Username"
+            default ""
+
+        config MONITOR_MQTT_PASSWORD
+            string "MQTT Password"
+            default ""
+
+        config MONITOR_MQTT_TOPIC_MESSAGE
+            string "MQTT topic for display messages"
+            default "homelab/monitor/message"
+
+        config MONITOR_MQTT_TOPIC_ALERT
+            string "MQTT topic for alerts"
+            default "homelab/monitor/alert"
+
+        config MONITOR_MQTT_TOPIC_STATUS
+            string "MQTT topic for status publish"
+            default "homelab/monitor/status"
+
+        config MONITOR_MQTT_CLIENT_ID
+            string "MQTT Client ID"
+            default "homelab_monitor_p4"
+    endmenu
+
+    menu "Display Settings - Guition JC4880P443C-I-W"
+        config MONITOR_DISPLAY_WIDTH
+            int "Display width (pixels)"
+            default 480
+
+        config MONITOR_DISPLAY_HEIGHT
+            int "Display height (pixels)"
+            default 800
+
+        config MONITOR_DISPLAY_LANE_BITRATE_MBPS
+            int "MIPI DSI lane bitrate (Mbps)"
+            default 500
+
+        config MONITOR_DISPLAY_PCLK_MHZ
+            int "MIPI DPI pixel clock (MHz)"
+            default 34
+
+        config MONITOR_BACKLIGHT_GPIO
+            int "Backlight GPIO"
+            default 23
+
+        config MONITOR_LCD_RESET_GPIO
+            int "LCD reset GPIO"
+            default 5
+
+        config MONITOR_TOUCH_I2C_SDA_GPIO
+            int "GT911 I2C SDA GPIO"
+            default 7
+
+        config MONITOR_TOUCH_I2C_SCL_GPIO
+            int "GT911 I2C SCL GPIO"
+            default 8
+    endmenu
+
+endmenu

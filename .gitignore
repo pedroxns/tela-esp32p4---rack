@@ -1,0 +1,19 @@
+# ESP-IDF build
+build/
+managed_components/
+
+# VS Code local settings
+.vscode/
+
+# Local ESP-IDF config, may contain Wi-Fi/MQTT secrets
+sdkconfig
+sdkconfig.old
+
+# Temporary / backup files
+*.bak
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

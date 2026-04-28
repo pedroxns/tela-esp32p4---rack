@@ -1,0 +1,21 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "display.c"
+        "wifi_manager.c"
+        "mqtt_manager.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        esp_lcd
+        esp_wifi
+        nvs_flash
+        esp_netif
+        esp_event
+        esp_timer
+        esp_driver_gpio
+        esp_driver_ledc
+        esp_hw_support
+        freertos
+        driver
+        log
+)
